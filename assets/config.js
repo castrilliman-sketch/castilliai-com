@@ -18,8 +18,8 @@ window.CASTILLIAI_CONFIG = {
   // Compliance toolkit "Buy" buttons. PLACEHOLDERS: paste each Stripe Payment
   // Link here when it exists (e.g. "https://buy.stripe.com/..."). While a value
   // is empty, its Buy button goes to the waitlist section (#waitlist).
-  BUY_URL_FULL_TOOLKIT: "",   // Full toolkit: £120 early bird to 31 Jan 2027, then £199
-  BUY_URL_LETTERS_PACK: ""    // Letters-only pack: £85
+  BUY_URL_FULL_TOOLKIT: "https://buy.stripe.com/7sYaEY4OO5Ec6RUcOx0VO00",   // Full toolkit: £120 early bird to 31 Jan 2027, then £199
+  BUY_URL_LETTERS_PACK: "https://buy.stripe.com/3cIdRaepo1nW4JM3dX0VO01"    // Letters-only pack: £85
 };
 
 (function () {
@@ -63,7 +63,7 @@ window.CASTILLIAI_CONFIG = {
       }
       var endpoint = C.WAITLIST_ENDPOINT || form.getAttribute('action');
       if (!endpoint) {
-        say('Online sign-up isn’t switched on yet, so your details haven’t been sent. Please use the “Prefer email?” link below to join the waitlist.', true);
+        say('Online sign-up isn’t switched on yet, so your details haven’t been sent. Please use the “Prefer email?” link below to get updates.', true);
         return;
       }
       say('Sending…');
