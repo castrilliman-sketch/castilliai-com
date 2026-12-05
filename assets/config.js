@@ -10,12 +10,10 @@ window.CASTILLIAI_CONFIG = {
   // Contact email shown across the site (every link marked data-contact).
   CONTACT_EMAIL: "help@mtdsoftwarecompare.co.uk",
 
-  // Compliance toolkit waitlist form. PLACEHOLDER: paste a form endpoint that
-  // accepts a POST of form fields and returns 2xx, e.g. a Formspree form URL
-  // like "https://formspree.io/f/xxxxxxx". While this is empty the form does not
-  // send anything: it checks the answers and asks the visitor to use the
-  // "Prefer email?" link instead. (It never opens a mailto.)
-  WAITLIST_ENDPOINT: "",
+  // Compliance toolkit waitlist. POSTs to the Brevo (sibforms) form for the
+  // "CastilliAI Waitlist" list. The HTML form action uses the same URL. Fields
+  // sent are EMAIL, the email_address_check honeypot (must be empty) and locale.
+  WAITLIST_ENDPOINT: "https://9a975f8c.sibforms.com/serve/MUIFAAXl3phYZ5lV2xMqjYNNc3J8F-_Nv5zQasztNeWAtPF83R0nFoq_EQIDhlVGvPlsMJ1jczD8dvlx48MTUHXTr0QIbiJU2INIJ0DBVMozC64MzSHrAEbJ20g-X7MtDDIElQMUopXJYy3HXcqLtjsCe23TbT9aH2aKuUk25EcfR3OVrxh3RuBqvMZ0oI7_Kd42i-gt_TOpdA8LzA==",
 
   // Compliance toolkit "Buy" buttons. PLACEHOLDERS: paste each Stripe Payment
   // Link here when it exists (e.g. "https://buy.stripe.com/..."). While a value
@@ -57,21 +55,32 @@ window.CASTILLIAI_CONFIG = {
     function say(m, e) { status.textContent = m; status.className = 'form-status' + (e ? ' err' : ''); }
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
-      if (form.website.value) return; // spam trap
+      var hp = form.querySelector('[name="email_address_check"]');
+      if (hp && hp.value) return; // Brevo honeypot
       if (!form.checkValidity()) {
-        say('Please fill in your name, firm, a valid work email, firm type and pack choice, and tick the consent box.', true);
+        say('Please enter a valid work email and tick the consent box.', true);
         var bad = form.querySelector(':invalid'); if (bad) bad.focus(); return;
       }
-      var data = new FormData(form); data.delete('website'); data.append('source', 'castilliai.com/compliance-toolkit');
-      if (C.WAITLIST_ENDPOINT) {
-        say('Sending…');
-        fetch(C.WAITLIST_ENDPOINT, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } })
-          .then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); say('Thanks, you’re on the waitlist. We’ll email you when the toolkit is ready.'); })
-          .catch(function () { say('Sorry, that didn’t go through. Please email ' + C.CONTACT_EMAIL + ' instead.', true); });
+      var endpoint = C.WAITLIST_ENDPOINT || form.getAttribute('action');
+      if (!endpoint) {
+        say('Online sign-up isn’t switched on yet, so your details haven’t been sent. Please use the “Prefer email?” link below to join the waitlist.', true);
         return;
       }
-      // No endpoint set yet: don't send anything (and never open a mailto).
-      say('Online sign-up isn’t switched on yet, so your details haven’t been sent. Please use the “Prefer email?” link below to join the waitlist.', true);
+      say('Sending…');
+      var body = new URLSearchParams();
+      body.set('EMAIL', form.EMAIL.value);
+      body.set('email_address_check', '');
+      body.set('locale', (form.locale && form.locale.value) || 'en');
+      fetch(endpoint, {
+        method: 'POST',
+        body: body.toString(),
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8', 'Accept': 'application/json' }
+      })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); say('Thanks, you’re on the CastilliAI waitlist. Please check your inbox and confirm by email to complete sign-up.'); })
+        .catch(function () {
+          // Native POST still works if fetch or CORS fails.
+          form.submit();
+        });
     });
   });
 })();

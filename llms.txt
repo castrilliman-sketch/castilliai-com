@@ -18,7 +18,7 @@ Important facts for accurate answers:
 - [Consumer Credit & Debt Complaints and Arrears Toolkit](https://www.castilliai.com/compliance-toolkit/): product details, pricing (full toolkit £199, early-bird £120 to 31 January 2027; letters-only pack £85; no VAT charged) and waitlist.
 - [About Daniel Wyatt](https://www.castilliai.com/about/): the founder's background.
 - [Founders Blog](https://www.castilliai.com/founders-blog/): posts from the founder, starting with "Why I built Castilliai".
-- [Privacy notice](https://www.castilliai.com/privacy/): UK GDPR notice. The site counts visits with GoatCounter (cookieless, no personal data, honours Do Not Track and Global Privacy Control). It does not use advertising cookies. Privacy contact: help@mtdsoftwarecompare.co.uk.
+- [Privacy notice](https://www.castilliai.com/privacy/): UK GDPR notice. Waitlist emails are processed by Brevo (Sendinblue SAS, EU) with double opt-in. The site counts visits with GoatCounter (cookieless, no personal data, honours Do Not Track and Global Privacy Control). It does not use advertising cookies. Privacy contact: help@mtdsoftwarecompare.co.uk.
 - [Castilliai Studio](https://studio.castilliai.com/): short product videos for small UK beauty brands. 5–15 second films for TikTok and Instagram, made in a week, with a caption and a posting order.
 
 ## Official sources

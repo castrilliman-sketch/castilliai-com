@@ -181,28 +181,15 @@
       <div class="wrap">
         <div class="section-head">
           <h2>Join the waitlist.</h2>
-          <p class="lead">Tell us a little about your firm and we’ll let you know when the toolkit is ready. Your answers also help us build the right thing.</p>
+          <p class="lead">Leave your email and we’ll let you know when the toolkit is ready.</p>
         </div>
-        <form class="waitlist" id="waitlist-form" novalidate>
-          <div class="field"><label for="wl-name">Your name</label><input id="wl-name" name="name" type="text" autocomplete="name" required></div>
-          <div class="field"><label for="wl-firm">Firm name</label><input id="wl-firm" name="firm" type="text" autocomplete="organization" required></div>
-          <div class="field"><label for="wl-email">Work email</label><input id="wl-email" name="email" type="email" autocomplete="email" required></div>
-          <div class="field"><label for="wl-type">Firm type</label>
-            <select id="wl-type" name="firm_type" required>
-              <option value="">Choose one</option>
-              <option>Consumer credit lender</option><option>Credit broker</option><option>Debt collector</option><option>Debt purchaser</option>
-              <option>Debt adviser / debt solutions</option><option>IFA / other FCA-regulated firm</option><option>Compliance consultant</option><option>Other</option>
-            </select></div>
-          <fieldset class="field full"><legend>Which pack interests you?</legend>
-            <label class="choice"><input type="radio" name="pack" value="Full toolkit (£120 early bird, then £199)" required><span>Full toolkit (£120 early bird to 31 January 2027, then £199)</span></label>
-            <label class="choice"><input type="radio" name="pack" value="Letters-only pack (£85)"><span>Letters-only pack (£85)</span></label>
-            <label class="choice"><input type="radio" name="pack" value="Not sure yet"><span>Not sure yet</span></label>
-          </fieldset>
-          <div class="field full"><label for="wl-pain">Your biggest complaints or arrears headache <span class="opt">(optional)</span></label>
-            <textarea id="wl-pain" name="headache" maxlength="1500" placeholder="For example: keeping the complaints log up to date, root-cause analysis, evidencing forbearance…"></textarea></div>
-          <div class="hp" aria-hidden="true"><label for="wl-website">Leave this empty</label><input id="wl-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <form class="waitlist" id="waitlist-form" method="POST" action="https://9a975f8c.sibforms.com/serve/MUIFAAXl3phYZ5lV2xMqjYNNc3J8F-_Nv5zQasztNeWAtPF83R0nFoq_EQIDhlVGvPlsMJ1jczD8dvlx48MTUHXTr0QIbiJU2INIJ0DBVMozC64MzSHrAEbJ20g-X7MtDDIElQMUopXJYy3HXcqLtjsCe23TbT9aH2aKuUk25EcfR3OVrxh3RuBqvMZ0oI7_Kd42i-gt_TOpdA8LzA==" novalidate>
+          <div class="field full"><label for="EMAIL">Work email</label><input id="EMAIL" name="EMAIL" type="email" autocomplete="email" required></div>
+          <div class="hp" aria-hidden="true"><label for="email_address_check">Leave this empty</label><input id="email_address_check" name="email_address_check" type="text" tabindex="-1" autocomplete="off"></div>
+          <input type="hidden" name="locale" value="en">
           <div class="field full"><label class="choice"><input type="checkbox" name="consent" value="yes" required><span>I’m happy for Daniel Wyatt, trading as NexusAI t/a CastilliAI (Castilliai), to email me about this toolkit, including when it’s ready, pricing and related updates. I can withdraw my consent at any time by emailing us or using the link in any email. See the <a href="/privacy/">privacy notice</a>.</span></label></div>
           <div class="form-actions"><button class="btn" type="submit">Join the waitlist</button><span class="small">Free. No payment. No obligation to buy.</span></div>
+          <p class="small" style="grid-column:1/-1;margin:0">We’ll email you a confirmation link. Please click it to join the waitlist.</p>
           <p class="form-status" id="wl-status" role="status" aria-live="polite"></p>
         </form>
         <p class="small center" style="margin-top:22px">Prefer email? Write to <a href="mailto:help@mtdsoftwarecompare.co.uk?subject=Compliance%20toolkit%20waitlist" data-contact data-subject="Compliance toolkit waitlist" data-show-email>help@mtdsoftwarecompare.co.uk</a> with the subject “Compliance toolkit waitlist”.</p>
