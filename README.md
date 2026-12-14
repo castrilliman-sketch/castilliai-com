@@ -1,6 +1,6 @@
 # castilliai.com
 
-Static site for Castilliai (NexusAI t/a CastilliAI), served by GitHub Pages from `main` (custom domain in `CNAME`).
+Static site for Castilliai, served by GitHub Pages from `main` (custom domain in `CNAME`).
 
 - Shared styles: `assets/site.css`
 - Site settings (MTD site link, contact email, waitlist endpoint): `assets/config.js`
