@@ -90,7 +90,7 @@ section:not(.alt) .monogram{background:var(--alt)}
 .post-list{list-style:none;padding:0;margin:0}
 .post-list li{border-top:1px solid var(--line);padding:30px 0}
 .post-list li:last-child{border-bottom:1px solid var(--line)}
-.post-list h3{font-size:28px}.post-list h3 a{color:var(--ink)}
+.post-list h2{font-size:28px;line-height:1.17;letter-spacing:-0.02em}.post-list h2 a{color:var(--ink)}
 .post-list p{color:var(--muted);margin:8px 0 0}
 /* toolkit */
 .price{font-size:48px;font-weight:700;letter-spacing:-0.03em;margin:6px 0 2px;line-height:1.1}
