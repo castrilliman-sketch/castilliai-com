@@ -53,7 +53,7 @@
         </ul>
         <p>This website does not use advertising or tracking cookies, and it does not take payments.</p>
         <h2>Visitor statistics</h2>
-        <p>We use <a href="https://www.goatcounter.com/">GoatCounter</a> to count visits, so we can see which pages are useful. It does not use cookies, and it does not collect your name, email address or anything you type.</p>
+        <p>We use <a href="https://www.goatcounter.com/">GoatCounter</a>, a privacy-friendly analytics service, to count visits, so we can see which pages are useful. It does not use cookies and does not collect personal data: it does not collect your name, email address or anything you type. We only see aggregate page-view counts.</p>
         <p>For a page view it records the page address, the site that sent you here, your browser and operating system type, screen size, and a country or region worked out from the IP address. A random visit ID stops a reload being counted twice. The IP address is held only in GoatCounter’s memory for a short time to create that ID, and it is not saved.</p>
         <p>We only look at totals, such as how many times a page was opened. We do not use the figures for advertising, and we do not use them to identify anyone. A visit is not counted if your browser sends a Do Not Track or Global Privacy Control signal.</p>
         <h2>Why we use it</h2>
@@ -98,6 +98,13 @@
       </div>
     </div>
   </footer>
-  <script src="/assets/analytics.js" defer></script>
+  <script>
+    /* Skip the count when the browser asks not to be tracked (Do Not Track or Global Privacy Control), as the privacy notice says. */
+    (function () {
+      var dnt = navigator.doNotTrack === "1" || window.doNotTrack === "1" || navigator.globalPrivacyControl === true;
+      if (dnt) window.goatcounter = { no_onload: true };
+    })();
+  </script>
+  <script data-goatcounter="https://castilliai.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -73,6 +73,13 @@
       </div>
     </div>
   </footer>
-  <script src="/assets/analytics.js" defer></script>
+  <script>
+    /* Skip the count when the browser asks not to be tracked (Do Not Track or Global Privacy Control), as the privacy notice says. */
+    (function () {
+      var dnt = navigator.doNotTrack === "1" || window.doNotTrack === "1" || navigator.globalPrivacyControl === true;
+      if (dnt) window.goatcounter = { no_onload: true };
+    })();
+  </script>
+  <script data-goatcounter="https://castilliai.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
