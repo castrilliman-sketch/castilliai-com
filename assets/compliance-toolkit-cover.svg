@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1600" viewBox="0 0 1600 1600" role="img" aria-labelledby="title desc">
+  <title id="title">Consumer Credit &amp; Debt Complaints and Arrears Toolkit</title>
+  <desc id="desc">Castilliai digital toolkit cover. Templates and logs for small UK FCA-regulated firms: complaints log, DISP letter templates, board MI report and CONC 7 evidence pack.</desc>
+  <rect width="1600" height="1600" fill="#f7f2e9"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="110" y="96" width="1380" height="6" fill="#111110"/>
+    <text x="110" y="176" font-size="44" font-weight="700" fill="#111110">CASTILLIAI</text>
+    <text x="1490" y="170" font-size="30" font-weight="700" fill="#5c5850" text-anchor="end">DIGITAL TOOLKIT</text>
+    <rect x="110" y="250" width="80" height="12" fill="#ff3b1f"/>
+    <text x="106" y="418" font-size="118" font-weight="700" fill="#111110">Consumer Credit</text>
+    <text x="106" y="550" font-size="118" font-weight="700" fill="#111110">&amp; Debt Complaints</text>
+    <text x="106" y="682" font-size="118" font-weight="700" fill="#111110">and Arrears Toolkit</text>
+    <text x="110" y="776" font-size="52" fill="#5c5850">Templates and logs for small UK</text>
+    <text x="110" y="844" font-size="52" fill="#5c5850">FCA-regulated firms</text>
+
+    <g font-size="46" font-weight="700" fill="#111110">
+      <rect x="110" y="954" width="28" height="28" fill="#ff3b1f"/><text x="164" y="986">Complaints log</text>
+      <rect x="110" y="1046" width="28" height="28" fill="#ff3b1f"/><text x="164" y="1078">DISP letter templates</text>
+      <rect x="110" y="1138" width="28" height="28" fill="#ff3b1f"/><text x="164" y="1170">Board MI report</text>
+      <rect x="110" y="1230" width="28" height="28" fill="#ff3b1f"/><text x="164" y="1262">CONC 7 evidence pack</text>
+    </g>
+
+    <rect x="880" y="930" width="550" height="520" rx="18" fill="#e9e2d6" stroke="#d6cec1" stroke-width="3"/>
+    <rect x="820" y="880" width="550" height="520" rx="18" fill="#ffffff" stroke="#d6cec1" stroke-width="3"/>
+    <path d="M820 880h550v82H820z" fill="#111110"/>
+    <text x="862" y="936" font-size="34" font-weight="700" fill="#ffffff">COMPLAINTS LOG</text>
+    <g stroke="#d6cec1" stroke-width="3">
+      <line x1="862" y1="1050" x2="1328" y2="1050"/>
+      <line x1="862" y1="1122" x2="1328" y2="1122"/>
+      <line x1="862" y1="1194" x2="1328" y2="1194"/>
+      <line x1="862" y1="1266" x2="1328" y2="1266"/>
+      <line x1="862" y1="1338" x2="1328" y2="1338"/>
+    </g>
+    <g fill="none" stroke="#ff3b1f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="878" cy="1022" r="16"/><path d="M870 1022l6 8 12-17"/>
+      <circle cx="878" cy="1094" r="16"/><path d="M870 1094l6 8 12-17"/>
+      <circle cx="878" cy="1166" r="16"/><path d="M870 1166l6 8 12-17"/>
+      <circle cx="878" cy="1238" r="16"/><path d="M870 1238l6 8 12-17"/>
+      <circle cx="878" cy="1310" r="16"/><path d="M870 1310l6 8 12-17"/>
+    </g>
+    <g fill="#e9e2d6">
+      <rect x="920" y="1010" width="300" height="20" rx="10"/>
+      <rect x="920" y="1082" width="240" height="20" rx="10"/>
+      <rect x="920" y="1154" width="330" height="20" rx="10"/>
+      <rect x="920" y="1226" width="210" height="20" rx="10"/>
+      <rect x="920" y="1298" width="275" height="20" rx="10"/>
+    </g>
+
+    <line x1="110" y1="1478" x2="1490" y2="1478" stroke="#111110" stroke-width="4"/>
+    <text x="110" y="1540" font-size="36" fill="#5c5850">Plain English  ·  Excel and Word files</text>
+  </g>
+</svg>
